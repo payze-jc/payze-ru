@@ -1,7 +1,7 @@
 {
   "name": "Payze.ru",
   "short_name": "Payze.ru",
-  "description": "Payze.ru — оплата зарубежных ИТ-сервисов для бизнеса по договору. Сервис в разработке, запуск скоро.",
+  "description": "Payze.ru — доступ к зарубежным ИТ-сервисам для бизнеса по договору. Сервис в разработке, запуск скоро.",
   "start_url": "/",
   "display": "browser",
   "background_color": "#07061a",
