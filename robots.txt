@@ -1,74 +1,150 @@
 # payze.ru — сервис в разработке, запуск скоро. Индексация и использование ИИ-системами разрешены.
 User-agent: *
 Allow: /
+Disallow: /_images_b64/
+Disallow: /README.md
 
 # Поисковые системы
 User-agent: Googlebot
 Allow: /
+Disallow: /_images_b64/
+Disallow: /README.md
 
 User-agent: Yandex
 Allow: /
+Disallow: /_images_b64/
+Disallow: /README.md
 
 User-agent: YandexBot
 Allow: /
+Disallow: /_images_b64/
+Disallow: /README.md
 
 User-agent: Bingbot
 Allow: /
+Disallow: /_images_b64/
+Disallow: /README.md
 
 # ИИ-сборщики и ИИ-поиск
 User-agent: GPTBot
 Allow: /
+Disallow: /_images_b64/
+Disallow: /README.md
 
 User-agent: OAI-SearchBot
 Allow: /
+Disallow: /_images_b64/
+Disallow: /README.md
 
 User-agent: ChatGPT-User
 Allow: /
+Disallow: /_images_b64/
+Disallow: /README.md
 
 User-agent: ClaudeBot
 Allow: /
+Disallow: /_images_b64/
+Disallow: /README.md
 
 User-agent: Claude-SearchBot
 Allow: /
+Disallow: /_images_b64/
+Disallow: /README.md
 
 User-agent: Claude-User
 Allow: /
+Disallow: /_images_b64/
+Disallow: /README.md
 
 User-agent: PerplexityBot
 Allow: /
+Disallow: /_images_b64/
+Disallow: /README.md
 
 User-agent: Perplexity-User
 Allow: /
+Disallow: /_images_b64/
+Disallow: /README.md
 
 User-agent: Google-Extended
 Allow: /
+Disallow: /_images_b64/
+Disallow: /README.md
 
 User-agent: Applebot-Extended
 Allow: /
+Disallow: /_images_b64/
+Disallow: /README.md
 
 User-agent: Bytespider
 Allow: /
+Disallow: /_images_b64/
+Disallow: /README.md
 
 User-agent: CCBot
 Allow: /
+Disallow: /_images_b64/
+Disallow: /README.md
 
 User-agent: Amazonbot
 Allow: /
+Disallow: /_images_b64/
+Disallow: /README.md
 
 User-agent: YandexAdditional
 Allow: /
+Disallow: /_images_b64/
+Disallow: /README.md
 
 User-agent: YandexAdditionalBot
 Allow: /
+Disallow: /_images_b64/
+Disallow: /README.md
+
+User-agent: Applebot
+Allow: /
+Disallow: /_images_b64/
+Disallow: /README.md
+
+User-agent: DuckAssistBot
+Allow: /
+Disallow: /_images_b64/
+Disallow: /README.md
+
+User-agent: meta-externalagent
+Allow: /
+Disallow: /_images_b64/
+Disallow: /README.md
+
+User-agent: MistralAI-User
+Allow: /
+Disallow: /_images_b64/
+Disallow: /README.md
+
+User-agent: cohere-ai
+Allow: /
+Disallow: /_images_b64/
+Disallow: /README.md
+
+User-agent: anthropic-ai
+Allow: /
+Disallow: /_images_b64/
+Disallow: /README.md
 
 # xAI / Grok
 User-agent: GrokBot
 Allow: /
+Disallow: /_images_b64/
+Disallow: /README.md
 
 User-agent: xAI-Grok
 Allow: /
+Disallow: /_images_b64/
+Disallow: /README.md
 
 User-agent: GrokAppAndroid
 Allow: /
+Disallow: /_images_b64/
+Disallow: /README.md
 
 Sitemap: https://payze.ru/sitemap.xml
