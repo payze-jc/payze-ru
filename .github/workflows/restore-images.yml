@@ -1,0 +1,30 @@
+name: Restore binary images
+on:
+  push:
+    branches: [main]
+    paths:
+      - '_images_b64/**'
+      - '.github/workflows/restore-images.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  restore:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Decode images from base64
+        run: |
+          for f in _images_b64/*.b64; do
+            out="$(basename "$f" .b64)"
+            base64 -d "$f" > "$out"
+          done
+          ls -la *.jpg *.png *.webp *.ico
+      - name: Commit decoded images
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- *.jpg *.png *.webp *.ico
+          if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
+          git commit -m "Восстановить бинарные изображения сайта из base64 [skip ci]"
+          git push origin HEAD:main
