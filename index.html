@@ -6,8 +6,11 @@
   <title>Payze.ru — оплата зарубежных ИТ-сервисов для бизнеса, скоро запуск</title>
   <meta name="description" content="Payze.ru — сервис для компаний и ИП: оплата подписок на зарубежные ИТ-сервисы и сервисы искусственного интеллекта по агентскому договору, в рублях по безналичному расчёту, с закрывающими документами через электронный документооборот. Скоро запуск.">
   <link rel="canonical" href="https://payze.ru/">
-  <meta name="robots" content="index, follow">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="author" content="Олег Пайзе">
   <meta name="theme-color" content="#07061a">
+  <meta name="color-scheme" content="dark">
+  <meta name="format-detection" content="telephone=no, email=no, address=no">
 
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ru_RU">
@@ -16,6 +19,7 @@
   <meta property="og:description" content="Оплата зарубежных ИТ-сервисов и цифровых товаров для бизнеса по агентскому договору, с закрывающими документами. Для компаний и ИП.">
   <meta property="og:url" content="https://payze.ru/">
   <meta property="og:image" content="https://payze.ru/og-image.jpg">
+  <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Payze.ru — скоро запуск">
@@ -24,29 +28,55 @@
   <meta name="twitter:title" content="Payze.ru — скоро запуск">
   <meta name="twitter:description" content="Оплата зарубежных ИТ-сервисов и цифровых товаров для бизнеса по агентскому договору, с закрывающими документами.">
   <meta name="twitter:image" content="https://payze.ru/og-image.jpg">
+  <meta name="twitter:image:alt" content="Payze.ru — скоро запуск">
 
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
   <link rel="icon" href="favicon.png" type="image/png" sizes="64x64">
+  <link rel="manifest" href="site.webmanifest">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="stylesheet" href="styles.css">
 
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Organization",
-    "@id": "https://payze.ru/#organization",
-    "name": "Payze.ru",
-    "url": "https://payze.ru/",
-    "logo": "https://payze.ru/apple-touch-icon.png",
-    "image": "https://payze.ru/og-image.jpg",
-    "description": "Проект для компаний и ИП: оплата подписок на зарубежные ИТ-сервисы и сервисы искусственного интеллекта по агентскому договору, с закрывающими документами. Сервис готовится к запуску.",
-    "founder": {
-      "@type": "Person",
-      "@id": "https://olegpayze.ru/#person",
-      "name": "Олег Пайзе",
-      "alternateName": ["Пайзе Олег Анатольевич", "Oleg Payze"],
-      "url": "https://olegpayze.ru/",
-      "sameAs": ["https://olegpayze.ru/", "https://payze-jc.github.io/"]
-    }
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://payze.ru/#organization",
+        "name": "Payze.ru",
+        "url": "https://payze.ru/",
+        "logo": "https://payze.ru/apple-touch-icon.png",
+        "image": "https://payze.ru/og-image.jpg",
+        "description": "Сервис для компаний и индивидуальных предпринимателей: оплата зарубежных ИТ-сервисов для бизнеса по договору, с закрывающими документами. Сервис в разработке, запуск скоро.",
+        "founder": {
+          "@id": "https://olegpayze.ru/#person"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://payze.ru/#website",
+        "name": "Payze.ru",
+        "url": "https://payze.ru/",
+        "inLanguage": "ru",
+        "publisher": {
+          "@id": "https://payze.ru/#organization"
+        }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://olegpayze.ru/#person",
+        "name": "Олег Пайзе",
+        "alternateName": [
+          "Пайзе Олег Анатольевич",
+          "Oleg Payze"
+        ],
+        "url": "https://olegpayze.ru/",
+        "sameAs": [
+          "https://t.me/olegpayze"
+        ]
+      }
+    ]
   }
   </script>
 </head>
