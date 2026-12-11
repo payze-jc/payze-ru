@@ -203,3 +203,7 @@ h2 { margin: 0 0 36px; font-size: clamp(28px, 3.4vw, 40px); line-height: 1.15; l
   h2 { margin-bottom: 26px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* Доступность: ссылка в тексте подчёркнута, видимый фокус */
+.foot a { text-decoration: underline; text-underline-offset: 3px; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
